@@ -3,9 +3,9 @@
 <!-- Header Wave -->
 <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0f0f0f,100:00b894&height=170§ion=header&text=Hey%2C%20I'm%20Pritam%20%F0%9F%91%8B&fontSize=42&fontColor=ffffff&animation=fadeIn&fontAlignY=52&desc=Student%20Developer%20%E2%80%A2%20IoT%20%E2%80%A2%20Flutter%20%E2%80%A2%20Full-Stack&descSize=16&descAlignY=76" alt="Header Banner" />
 
-<!-- Typing Animation -->
+<!-- Self-Hosted Animated Tagline -->
 <a href="https://github.com/pritamxdev">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&pause=1000&color=00B894¢er=true&vCenter=true&width=500&lines=IoT+%26+ESP32+Developer;Flutter+App+Developer;Full+Stack+Web+Developer;DSA+with+C+%26+Java;Always+learning%2C+always+building." alt="Typing SVG" />
+  <img src="./typing.svg" alt="Animated Tagline" />
 </a>
 
 <br/>
@@ -185,28 +185,3 @@
 <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:00b894,100:0f0f0f&height=100§ion=footer&animation=fadeIn" alt="Footer Banner" />
 
 </div>
-
-<!--
-════════════════════════════════════════
-  QUICK SETUP CHECKLIST
-════════════════════════════════════════
-  1. Replace these 4 repo placeholders:
-     YOUR-IOT-PROJECT
-     YOUR-FLUTTER-APP
-     YOUR-WEB-PROJECT
-     YOUR-DSA-REPO
-
-  2. Replace coding profile placeholders (or remove any you don't use):
-     YOUR-LEETCODE-USERNAME
-     YOUR-GFG-USERNAME
-     YOUR-HACKERRANK-USERNAME
-
-  3. Replace social placeholders:
-     YOUR-LINKEDIN-ID        →  e.g. pritam-halder
-     YOUR-X-USERNAME         →  e.g. pritamxdev
-     YOUR-INSTAGRAM-USERNAME →  e.g. pritamxdev
-     YOUR-THREADS-USERNAME   →  e.g. pritamxdev
-     YOUR-FACEBOOK-ID        →  e.g. yourfbhandle
-     YOUR-NUMBER             →  e.g. 919876543210 (country code + number, no + or spaces)
-════════════════════════════════════════
--->
