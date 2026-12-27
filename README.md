@@ -3,12 +3,7 @@
 <!-- Header Wave -->
 <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0f0f0f,100:00b894&height=170§ion=header&text=Hey%2C%20I'm%20Pritam%20%F0%9F%91%8B&fontSize=42&fontColor=ffffff&animation=fadeIn&fontAlignY=52&desc=Student%20Developer%20%E2%80%A2%20IoT%20%E2%80%A2%20Flutter%20%E2%80%A2%20Full-Stack&descSize=16&descAlignY=76" alt="Header Banner" />
 
-<!-- Self-Hosted Animated Tagline -->
-<a href="https://github.com/pritamxdev">
-  <img src="https://raw.githubusercontent.com/pritamxdev/pritamxdev/main/typing.svg" alt="Animated Tagline" />
-</a>
-
-<br/>
+<p><code>IoT & ESP32</code> • <code>Flutter</code> • <code>Full-Stack Web</code> • <code>DSA (C & Java)</code></p>
 
 <!-- Top Metrics & Status -->
 ![Profile Views](https://komarev.com/ghpvc/?username=pritamxdev&color=00b894&style=flat-square&label=Profile+Views)
