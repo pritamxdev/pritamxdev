@@ -5,7 +5,7 @@
 
 <!-- Self-Hosted Animated Tagline -->
 <a href="https://github.com/pritamxdev">
-  <img src="./typing.svg" alt="Animated Tagline" />
+  <img src="https://raw.githubusercontent.com/pritamxdev/pritamxdev/main/typing.svg" alt="Animated Tagline" />
 </a>
 
 <br/>
