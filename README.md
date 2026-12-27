@@ -5,7 +5,7 @@
 
 <!-- Typing Animation -->
 <a href="https://github.com/pritamxdev">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&duration=3000&pause=1000&color=00B894¢er=true&vCenter=true&width=520&lines=IoT+%26+ESP32+Hardware+Developer;Cross-Platform+Flutter+Developer;Full-Stack+Web+Developer+(Node.js);Grinding+DSA+with+C+%26+Java;Always+learning%2C+always+building." alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&pause=1000&color=00B894¢er=true&vCenter=true&width=500&lines=IoT+%26+ESP32+Developer;Flutter+App+Developer;Full+Stack+Web+Developer;DSA+with+C+%26+Java;Always+learning%2C+always+building." alt="Typing SVG" />
 </a>
 
 <br/>
@@ -105,25 +105,12 @@
 
 ## 🚀 Featured Projects
 
-<div align="center">
-
-<a href="https://github.com/pritamxdev/YOUR-IOT-PROJECT">
-  <img width="48%" src="https://github-readme-stats.vercel.app/api/pin/?username=pritamxdev&repo=YOUR-IOT-PROJECT&bg_color=0f0f0f&title_color=00b894&text_color=e2e8f0&icon_color=00b894&border_color=00b894" alt="IoT Project" />
-</a>
-<a href="https://github.com/pritamxdev/YOUR-FLUTTER-APP">
-  <img width="48%" src="https://github-readme-stats.vercel.app/api/pin/?username=pritamxdev&repo=YOUR-FLUTTER-APP&bg_color=0f0f0f&title_color=00b894&text_color=e2e8f0&icon_color=00b894&border_color=00b894" alt="Flutter App" />
-</a>
-
-<br/>
-
-<a href="https://github.com/pritamxdev/YOUR-WEB-PROJECT">
-  <img width="48%" src="https://github-readme-stats.vercel.app/api/pin/?username=pritamxdev&repo=YOUR-WEB-PROJECT&bg_color=0f0f0f&title_color=00b894&text_color=e2e8f0&icon_color=00b894&border_color=00b894" alt="Web Project" />
-</a>
-<a href="https://github.com/pritamxdev/YOUR-DSA-REPO">
-  <img width="48%" src="https://github-readme-stats.vercel.app/api/pin/?username=pritamxdev&repo=YOUR-DSA-REPO&bg_color=0f0f0f&title_color=00b894&text_color=e2e8f0&icon_color=00b894&border_color=00b894" alt="DSA Repository" />
-</a>
-
-</div>
+| Project | Description | Tech Stack | Link |
+| :--- | :--- | :--- | :---: |
+| **🔌 Smart IoT System** | ESP32 sensor monitoring & MQTT automation | `ESP32` `C++` `MQTT` | [Repo](https://github.com/pritamxdev/YOUR-IOT-PROJECT) |
+| **📱 Flutter App** | Cross-platform mobile app with Firebase backend | `Flutter` `Dart` `Firebase` | [Repo](https://github.com/pritamxdev/YOUR-FLUTTER-APP) |
+| **🌐 Full-Stack Web App** | Responsive web application with REST APIs | `Node.js` `React` `MongoDB` | [Repo](https://github.com/pritamxdev/YOUR-WEB-PROJECT) |
+| **🧠 DSA Practice** | Data Structures & Algorithms solutions | `C` `Java` | [Repo](https://github.com/pritamxdev/YOUR-DSA-REPO) |
 
 ---
 
@@ -131,13 +118,15 @@
 
 <div align="center">
 
-<img height="180em" src="https://github-readme-stats.vercel.app/api?username=pritamxdev&show_icons=true&count_private=true&hide_border=false&bg_color=0f0f0f&title_color=00b894&icon_color=00b894&text_color=e2e8f0&border_color=1f2937" alt="GitHub Stats" />
+<img height="180em" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=pritamxdev&theme=github_dark" alt="GitHub Stats" />
  
 <img height="180em" src="https://github-readme-streak-stats.herokuapp.com/?user=pritamxdev&hide_border=false&background=0f0f0f&border=1f2937&ring=00b894&fire=00b894&currStreakLabel=00b894&sideLabels=e2e8f0&currStreakNum=ffffff&sideNums=ffffff&dates=94a3b8" alt="GitHub Streak" />
 
 <br/><br/>
 
-<img height="165em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=pritamxdev&layout=compact&langs_count=8&hide_border=false&bg_color=0f0f0f&title_color=00b894&text_color=e2e8f0&border_color=1f2937" alt="Top Languages" />
+<img height="180em" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=pritamxdev&theme=github_dark" alt="Repos Per Language" />
+ 
+<img height="180em" src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=pritamxdev&theme=github_dark" alt="Most Commit Language" />
 
 </div>
 
@@ -201,22 +190,19 @@
 ════════════════════════════════════════
   QUICK SETUP CHECKLIST
 ════════════════════════════════════════
-  1. Create a public repo named exactly: pritamxdev
-     (github.com/new → Repository name = pritamxdev)
-
-  2. Replace these 4 repo placeholders:
+  1. Replace these 4 repo placeholders:
      YOUR-IOT-PROJECT
      YOUR-FLUTTER-APP
      YOUR-WEB-PROJECT
      YOUR-DSA-REPO
 
-  3. Replace coding profile placeholders (or remove any you don't use):
+  2. Replace coding profile placeholders (or remove any you don't use):
      YOUR-LEETCODE-USERNAME
      YOUR-GFG-USERNAME
      YOUR-HACKERRANK-USERNAME
 
-  4. Replace social placeholders:
-     YOUR-LINKEDIN-ID        →  e.g. pritam-kumar
+  3. Replace social placeholders:
+     YOUR-LINKEDIN-ID        →  e.g. pritam-halder
      YOUR-X-USERNAME         →  e.g. pritamxdev
      YOUR-INSTAGRAM-USERNAME →  e.g. pritamxdev
      YOUR-THREADS-USERNAME   →  e.g. pritamxdev
